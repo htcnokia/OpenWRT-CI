@@ -245,6 +245,7 @@ UPDATE_PACKAGE "openwrt-bandix" "timsaya/openwrt-bandix" "main" "" "openwrt-band
 UPDATE_PACKAGE "luci-app-bandix" "timsaya/luci-app-bandix" "main" "" "luci-app-bandix" || SOFT_FAIL "luci-app-bandix"
 UPDATE_PACKAGE "luci-app-cpu-perf" "gSpotx2f/luci-app-cpu-perf" "master" || HARD_FAIL "luci-app-cpu-perf"
 UPDATE_PACKAGE "luci-app-homeproxy" "htcnokia/luci-app-homeproxy-pro" "add-featyre" || HARD_FAIL "luci-app-homeproxy"
+#UPDATE_PACKAGE "luci-app-timecontrol" "gaobin89/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
 UPDATE_PACKAGE "luci-app-timecontrol" "htcnokia/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
 UPDATE_PACKAGE "luci-app-gecoosac" "laipeng668/luci-app-gecoosac" "main" "" "gecoosac" || SOFT_FAIL "luci-app-gecoosac"
 
