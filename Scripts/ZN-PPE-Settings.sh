@@ -47,6 +47,15 @@ uci -q commit firewall
 #RPS：源码中 packet_steering 未设置时等同模式1；实测模式1(CPU1-3)在 CPU0 软中断占用与延迟稳定性上优于关闭，故显式写入
 uci -q set network.globals.packet_steering='1'
 uci -q commit network
+
+uci -q set firewall.@defaults[0].flow_offloading='1'
+uci -q set firewall.@defaults[0].flow_offloading_hw='0'
+uci -q set firewall.@defaults[0].fullcone=0
+for s in $(uci show firewall | sed -n "s/^\(firewall\.[^.]*\)=zone$/\1/p"); do
+	uci -q set "${s}.fullcone=0"
+done
+uci -q commit firewall
+
 exit 0
 UCI
 chmod +x ./files/etc/uci-defaults/99-zn-ppe-wired
