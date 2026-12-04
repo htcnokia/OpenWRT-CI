@@ -240,16 +240,12 @@ IMPORT_PACKAGE_FROM_REPO() {
 # 软件包调用列表
 # UPDATE_PACKAGE "包名" "项目地址" "项目分支" "pkg，可选，从大杂烩中单独提取包名插件"
 # ============================================================
-UPDATE_PACKAGE "argon" "sbwml/luci-theme-argon" "openwrt-25.12"
 UPDATE_PACKAGE "aurora" "eamonxg/luci-theme-aurora" "master"
-UPDATE_PACKAGE "fluent" "LazuliKao/luci-theme-fluent" "main"
-UPDATE_PACKAGE "footstrap" "VizzleTF/luci-theme-footstrap" "main"
-
 UPDATE_PACKAGE "openwrt-bandix" "timsaya/openwrt-bandix" "main" "" "openwrt-bandix" || SOFT_FAIL "openwrt-bandix"
 UPDATE_PACKAGE "luci-app-bandix" "timsaya/luci-app-bandix" "main" "" "luci-app-bandix" || SOFT_FAIL "luci-app-bandix"
 UPDATE_PACKAGE "luci-app-cpu-perf" "gSpotx2f/luci-app-cpu-perf" "master" || HARD_FAIL "luci-app-cpu-perf"
 UPDATE_PACKAGE "luci-app-homeproxy" "htcnokia/luci-app-homeproxy-pro" "add-featyre" || HARD_FAIL "luci-app-homeproxy"
-UPDATE_PACKAGE "luci-app-timecontrol" "gaobin89/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
+UPDATE_PACKAGE "luci-app-timecontrol" "htcnokia/luci-app-timecontrolor" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
 UPDATE_PACKAGE "luci-app-gecoosac" "laipeng668/luci-app-gecoosac" "main" "" "gecoosac" || SOFT_FAIL "luci-app-gecoosac"
 
 
