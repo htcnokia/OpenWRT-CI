@@ -248,7 +248,12 @@ UPDATE_PACKAGE "luci-app-homeproxy" "htcnokia/luci-app-homeproxy-pro" "add-featy
 UPDATE_PACKAGE "luci-app-timecontrol" "htcnokia/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
 UPDATE_PACKAGE "luci-app-gecoosac" "laipeng668/luci-app-gecoosac" "main" "" "gecoosac" || SOFT_FAIL "luci-app-gecoosac"
 
+# ============================================================
+# VIKINGYFY 最新 sing-box（精确提取，替代原 UPDATE_PACKAGE "pkg" 方式）
+# ============================================================
+echo "[ZN-Packages] Importing VIKINGYFY sing-box..."
 
+IMPORT_PACKAGE_FROM_REPO "sing-box" "VIKINGYFY/packages" "main" || HARD_FAIL "sing-box"
 #引入私有扩展脚本
 if [ -f "$GITHUB_WORKSPACE/Scripts/ZN-PPE-PRIVATE.sh" ]; then
 	source "$GITHUB_WORKSPACE/Scripts/ZN-PPE-PRIVATE.sh"
