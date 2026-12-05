@@ -264,18 +264,13 @@ IMPORT_PACKAGE_FROM_REPO "luci-app-wolultra" "VIKINGYFY/packages" "main" || SOFT
 rm -rf ./package/luci-app-homeproxy
 #UPDATE_PACKAGE "luci-app-homeproxy" "szwjp/luci-app-homeproxy-pro" "main" || HARD_FAIL "luci-app-homeproxy"
 UPDATE_PACKAGE "luci-app-homeproxy" "htcnokia/luci-app-homeproxy-pro" "add-featyre" || HARD_FAIL "luci-app-homeproxy"
-
-UPDATE_PACKAGE "luci-app-timecontrol" "gaobin89/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
-
+UPDATE_PACKAGE "luci-app-timecontrol" "htcnokia/luci-app-timecontrol" "js" "" "timecontrol" || SOFT_FAIL "luci-app-timecontrol"
 UPDATE_PACKAGE "natmapt" "muink/openwrt-natmapt" "master" || SOFT_FAIL "natmapt"
 UPDATE_PACKAGE "stuntman" "muink/openwrt-stuntman" "master" || SOFT_FAIL "stuntman"
 UPDATE_PACKAGE "luci-app-natmapt" "muink/luci-app-natmapt" "master" || SOFT_FAIL "luci-app-natmapt"
-
 UPDATE_PACKAGE "luci-app-gecoosac" "laipeng668/luci-app-gecoosac" "main" "" "gecoosac" || SOFT_FAIL "luci-app-gecoosac"
-
 UPDATE_PACKAGE "openwrt-bandix" "timsaya/openwrt-bandix" "main" "" "openwrt-bandix" || SOFT_FAIL "openwrt-bandix"
 UPDATE_PACKAGE "luci-app-bandix" "timsaya/luci-app-bandix" "main" "" "luci-app-bandix" || SOFT_FAIL "luci-app-bandix"
-
 
 # ============================================================
 # 更新软件包版本
