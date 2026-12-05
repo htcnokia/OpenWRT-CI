@@ -15,14 +15,6 @@
 
 set -uo pipefail
 
-REQUIRED="${ZN_REQUIRED_PKGS:-luci-app-homeproxy sing-box}"
-# sqm-scripts-nss 在 feeds 里并不存在：NSS 版 SQM 脚本由 ZN-Settings.sh 手动下载 nss-zk.qos 提供，这行配置本就是空操作
-IGNORE="${ZN_VERIFY_IGNORE:-^(kmod-ath|kmod-usb|ath11k|wpad|usbutils|usb-modeswitch|usbmuxd|automount|sqm-scripts-nss)}"
-WS="${GITHUB_WORKSPACE:-.}"
-CFG_DIR="$WS/Config"
-
-[ -f .config ] || { echo "[ZN-Verify] 没有 .config，跳过"; exit 0; }
-
 WARN=()
 FAIL=()
 SUMMARY="${GITHUB_STEP_SUMMARY:-/dev/null}"
